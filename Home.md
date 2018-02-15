@@ -4,7 +4,7 @@ Member1 Id:8
 
 Member2 Name:Hemasree Koganti
 
-Member2 Id:8
+Member2 Id:11
 
 Member2 wiki link: https://github.com/khemasree/CS5551_team1-2_labassignment/wiki/Lab-2
 
