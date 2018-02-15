@@ -1,3 +1,13 @@
+Member1 Name: Sai priyanka gurajada
+
+Member1 Id:8
+
+Member2 Name:Hemasree Koganti
+
+Member2 Id:8
+
+Member2 wiki link: https://github.com/khemasree/CS5551_team1-2_labassignment/wiki/Lab-2
+
 Created Mashup application using weather api and watson test to speech API, Following is the code snippet
 
  ![](https://github.com/spriyankag/LAB-2/blob/master/Documentation/Mashup%20Apllication%20code%20snippet.png)
