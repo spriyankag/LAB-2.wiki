@@ -26,3 +26,6 @@ JSLint verification screenshot
 
 
 ![](https://github.com/spriyankag/LAB-2/blob/master/Documentation/JS%20Lint%20report.png)
+
+References:
+Google Oauth2.0 services, Facebook services, Weather API, Watson API
